@@ -11,7 +11,7 @@ This is a template for Workshop Students Project Submissions
 
 ### 1. Repository Setup
 - Click `Use this template` and create a new repository
-- Name it: `<YOUR-NAME>-Challenge` (e.g., `AliErcanOzgokce-Challenge`)
+- Name it: `<YOUR-NAME>-Challenge` (e.g., `Nasır Kırmızı`)
 - Make sure the repository is **Public**
 - Clone the repository:
   ```bash

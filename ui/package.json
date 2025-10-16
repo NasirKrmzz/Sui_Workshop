@@ -2,16 +2,13 @@
   "name": "ui-app",
   "version": "1.0.0",
   "description": "UI Dapp",
-  "homepage": "https://yourusername.github.io/OnurDogan-Challenge/",
-  "bugs": {
-    "url": "https://github.com/MystenLabs/sui-community-project-template/issues"
-  },
+  "homepage": "https://nasirkrmzz.github.io/Sui_Workshop/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MystenLabs/sui-community-project-template.git"
+    "url": "git+https://github.com/NasirKrmzz/Sui_Workshop.git"
   },
   "license": "ISC",
-  "author": "",
+  "author": "Nasır Kırmızı",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
